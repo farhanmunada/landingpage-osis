@@ -1,0 +1,134 @@
+/* ================== Home Page Specific ================== */
+
+/* Jika ada styling hero khusus di Home, bisa ditambahkan di sini */
+/* Contoh: menambahkan background image khusus Home */
+.hero {
+    /* Hanya override jika berbeda dari app.css */
+    /* background-image: url('../img/home-hero.jpg'); */
+}
+
+/* ================== Proker Detail ================== */
+.proker-detail {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.proker-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+.proker-meta {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 1rem;
+}
+
+.proker-content {
+    line-height: 1.7;
+    font-size: 1.05rem;
+    color: #374151;
+    margin-bottom: 2rem;
+}
+
+.btn-back {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.75rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    background-color: #1e40af;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.page-header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin-top: -64px;
+    padding: 120px 0 80px;
+    color: white;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.search-filter {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-top: -30px;
+    position: relative;
+    z-index: 10;
+}
+
+.search-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.category-select {
+    min-width: 200px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    padding: 10px 15px;
+    font-size: 0.95rem;
+}
+
+.search-input {
+    flex-grow: 1;
+    position: relative;
+}
+
+.search-input input {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    padding-left: 40px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6b7280;
+}
+
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .search-wrapper {
+        flex-direction: column;
+    }
+
+    .category-select {
+        width: 100%;
+    }
+}
